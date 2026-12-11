@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# Сборка приложения
+StocksMonitor/build/
+StocksMonitor/.build/
+build/
+"Stocks Monitor.app"/
+
+# Логи
+*.log
